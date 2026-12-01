@@ -327,7 +327,10 @@ Meló Nabius Síndria
             }
             System.out.println("");
         }
+
             
+        //en la practica el while ha de ser mientras personaje!=destino
+        //para mover p tenemos que sumar columnas o filas etc. 
     }
 
 }
