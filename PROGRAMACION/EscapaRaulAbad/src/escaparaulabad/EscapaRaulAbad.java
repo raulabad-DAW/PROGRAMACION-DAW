@@ -78,7 +78,17 @@ public class EscapaRaulAbad {
             System.out.println("");
         }
         
-            System.out.println("Ahora bien, explicaremos la lista d");
+            System.out.println("Ahora bien, explicaremos la lista de movimientos:");
+            System.out.println(
+            """
+            ======MOVIMIENTOS======
+            W -> arriba
+            S -> abajo
+            D-> derecha
+            A -> izquierda
+            
+            """);
+            
         
                  } while (personaje!=destino);
 
