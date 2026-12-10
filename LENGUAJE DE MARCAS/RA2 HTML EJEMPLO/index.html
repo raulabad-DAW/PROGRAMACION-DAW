@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mi primera página</title>
+</head>
+
+<body>
+    <!--
+    Este va a ser mi primer comentario jeje xd
+    -->
+    <h1>Pepinos Manolo</h1>
+
+    <a href="https://www.agroboca.com/comprar/pepinos" target="_blank"> Visitar tienda</a>
+    <p>
+        <img src="pepino.jpeg" width="150" height="150" alt="Pepino suculento" title="icono de pepino" <p>
+    </p>
+    <h2> Tipos de pepino</h2>
+
+    <ul>
+        <li>Pepino moreno</li>
+        <li>Pepino rubio</li>
+        <li>Pepino albino</li>
+
+
+    </ul>
+
+    <p> estos pepinos surgieron de un lugar lejano</p>
+    <p> estos <strong>tambien</strong></p>
+
+    <section id="pedidos">
+
+        <h2> Mis pedidos</h2>
+
+        <table border="1"> <!-- Esto es para que las tablas tengan su borde-->
+
+            <thead>
+                <tr>
+                    <th>N de pedido</th> <!-- Celda de encabezados-->
+                    <th>Fecha</th>
+                    <th>Importe</th>
+                    <th>Fecha</th>
+                    <th>Ver detalles</th> <!-- Si quiero que se fuisonen dos columnsas, th colspan=2-->
+                </tr>
+
+            </thead>
+
+            <!-- Cuerpo de la tabla -->
+            <tbody>
+                <tr>
+                    <td>#012</td>
+                    <td>14-01-2025</td>
+                    <td>221€</td>
+                    <td>#012</td>
+                    <td><a href="https://www.agroboca.com/comprar/pepinos" target="_blank"> Visitar tienda</a></td>
+                </tr>
+                <tr>
+                    <td>#012</td>
+                    <td>14-01-2025</td>
+                    <td>221€</td>
+                    <td>#012</td>
+                    <td><a href="https://www.agroboca.com/comprar/pepinos" target="_blank"> Visitar tienda</a></td>
+                </tr>
+                <tr>
+                    <td>#012</td>
+                    <td>14-01-2025</td>
+                    <td>221€</td>
+                    <td>#012</td>
+                    <td><a href="https://www.agroboca.com/comprar/pepinos" target="_blank"> Visitar tienda</a></td>
+                </tr>
+                <tr>
+                    <td>#012</td>
+                    <td>14-01-2025</td>
+                    <td>221€</td>
+                    <td>#012</td>
+                    <td><a href="https://www.agroboca.com/comprar/pepinos" target="_blank"> Visitar tienda</a></td>
+                </tr>
+
+            </tbody>
+        </table>
+    </section>
+    <p></p>
+    <p></p>
+    <p></p>
+
+    <!-- Sección de contacto-->
+
+    <section id="contacto">
+
+        <!-- Inicio formulario-->
+
+        <form>
+
+            <fieldset> <!-- Como un marquito que enrolla todo ese beta-->
+                <legend> Datos básicos</legend> <!-- Título del marquito-->
+
+            <label>Nombre:
+            <input type="text" placeholder="Escribe aquí tu nombre" required> <!-- EL required significa relleno obligatorio-->
+            </label>
+            <!-- Es recomendable poner el fin de etiqueta aquí, con tal de que si le damos a la cosa de Nombre ya entra directamente al input-->
+            <p></p>
+            <p></p>
+            <p></p>
+            <label>Edad:
+            <input type="number" placeholder="Escribe aquí tu edad"> <!-- Se puede poner además, un max="", o un min="" para máximos o mínimos, y además un step="" que es cuanto sube en unidad esa edad.-->
+            </label>
+            <p></p>
+            <p></p>
+            <p></p>
+            <label>Fecha nacimiento:
+            <input type="date" placeholder="Escribe aquí tu fecha">
+            </label>
+            <p></p>
+            <p></p>
+            <p></p>
+            <label>Email:
+            <input type="email" placeholder="Escribe aquí tu email">
+            </label>
+            <p></p>
+            <p></p>
+            <p></p>
+            <label>Teléfono:
+            <input type="tel" placeholder="Escribe aquí tu teléfono"> <!-- Si entras con un móvil y pinchas, te abrirá el teclado númerico-->
+            </label>
+            <p></p>
+            <p></p>
+            <p></p>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Fecha, hora y números</legend>
+
+                <label>Hora preferida:
+            <input type="time"> 
+            <p></p>
+            
+             <label>Cita, (fecha y hora):
+            <input type="datetime-local"> <!--Datetime a secas no va a dejar utilizar algunos navegadores, el datetime-local SI debemos utilizarlo-->
+            </label>            
+            <p></p>  
+
+             <label>Mes: </label>
+            <input type="month"> 
+            <p></p>
+
+             <label>Semana: </label>
+            <input type="week"> 
+            <p></p>
+
+             <label>Prioridad (0 - 100): </label>
+            <input id="valorRango" type="range" min="0" max="1000" value="500" oninput="document.getElementById ('nRango').value=this.value"> <!-- Value es el valor por defecto por el cual queremos que aparezca la barrita-->
+            <output id="nRango">500</output>
+            <p></p>
+
+             <label>Color: </label>
+            <input type="color"> 
+            <p></p>
+
+
+
+            </fieldset>
+
+            <fieldset>
+                <legend>Selectores</legend>
+
+                <fieldset>
+                    <legend>Tipo de pepino</legend> <!-- Se supone que de por si, el type radio la naturaleza es solo poder seleccionar uno.-->
+
+                    <input type="radio" name="tipoPepino" value="moreno"> <!--Si ponemos checked despues de moreno, aparece marcado automaticamente-->
+                    <label>Pepino Moreno</label>
+
+                    <input type="radio" name="tipoPepino" value="rubio">
+                    <label>Pepino Rubio</label>
+
+                    <input type="radio" name="tipoPepino" value="albino">
+                    <label>Pepino Albino</label>
+
+
+                </fieldset>
+
+
+            </fieldset>
+
+            <fieldset>
+        <legend>Extras</legend> <!-- La naturaleza del checkbox es elegir uno o varios.-->
+
+        <input id="ext_ketchup" type="checkbox" name="extras" value="ketchup">
+        <label for="ext_ketchup">Ketchup</label>
+        <p></p>
+
+        <input id="ext_costilleta" type="checkbox" name="extras" value="costilleta">
+        <label for="ext_costilleta">Costilleta</label>
+        <p></p>
+
+        <input id="ext_nocilla" type="checkbox" name="extras" value="nocilla">
+        <label for="ext_nocilla">Nocilla</label>
+        <p></p>
+        <!--
+          Checkboxes permiten selección múltiple. Con el mismo name, el servidor recibirá varias claves con ese name.
+          En algunos backends conviene usar name="extras[]" para recibir un array.
+        -->
+      </fieldset>
+
+      <label for="s-variedad">Variedad</label>
+      <select id="s-variedad" name="s-variedad"> <!--Aqui se puede poner un size=2, que significa que fuerza la barra movil de manera que el resto de elementos estén ocultos y se tenga que mover esta barra.-->
+        <!-- <select>: lista desplegable. -->
+        <option value="sinOpcion">------</option> <!--Esto se hace que de manera, este preseleccionada esta, y asi evitar errores para el usuario. Esto se hace selected también para que quede seleccionada ya de por si, igual que checked arriba.-->
+        <optgroup label="Clásicos">
+          <option value="Holandés">Holandés</option>
+          <option value="Espanol">Español</option>
+        </optgroup>
+        <optgroup label="Modernos">
+          <option value="Pelao">Pelao</option>
+        </optgroup>
+      </select>
+
+      <p></p>
+
+      <label>Lote (elige varios)</label>
+      <select name="lotes[]" multiple size="4">
+        <option value="lote-a"> LOTE A</option>
+        <option value="lote-b"> LOTE B</option>
+        <option value="lote-c"> LOTE C</option>
+        <option value="lote-d"> LOTE D</option>
+        <option value="lote-e"> LOTE E</option>
+        <option value="lote-f"> LOTE F</option>
+
+      </select>
+
+      <p></p>
+      <p></p>
+
+
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Textos y archivos</legend>
+
+        <label>Observaciones:</label>
+        <textarea id="textarea1" rows="4" cols="40"></textarea>
+
+        <p></p>
+        <p></p>
+
+        <label>Adjutar factura(s)</label>
+        <input id="facturas" type="file" accept=".pdf, .jpg" multiple> <!-- Aqui se guarda la ruta del archivo. Además, con accept, se puede hacer un filtro para elegir solo los archivos que queramos en el servidor, y con multiple cuantos archivos aceptamos--> 
+        <!-- se hace mediante accept=.jpg, .png, sin embargo, esto realmente no hace que no se puedan enviar, sino que hace como un primer filtro en el explorador de archivos.-->
+
+    </fieldset>
+
+    <fieldset>
+        <legend>Progreso</legend>
+
+        <label>Progreso de la carga</label>
+        <progress value="70"max="100"></progress>
+
+
+    </fieldset>
+
+    <p></p>
+
+            <button type="submit">Enviar</button> <!-- Botón para enviar formulario-->
+            <p></p>
+            <button type="reset">Limpiar formulario</button>
+
+        </form>
+
+
+
+
+
+
+    </section>
+
+
+
+</body>
+
+</html>
