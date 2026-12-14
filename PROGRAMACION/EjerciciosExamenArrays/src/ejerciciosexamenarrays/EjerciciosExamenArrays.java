@@ -314,16 +314,32 @@ Pregunta l’usuari de quina pregunta vol consultar la resposta correcta i mostr
 //System.out.print("¿De qué pregunta quieres consultar la respuesta? (1-9): ");
 //char pregunta = s.next().charAt(0);
 //
-//for (int j = 0; j < test[0].length; j++) {
-//    if (test[0][j] == pregunta) {
-//        System.out.println("La respuesta correcta de la pregunta " + pregunta + " es: " + test[1][j]);
-//        encontrada = true;
-//    }
-//}
-//
-//if (!encontrada) {
-//    System.out.println("Esa pregunta no existe en el test.");
-//}
+for (int j = 0; j < test[0].length; j++) {
+    if (test[0][j] == pregunta) {
+        System.out.println("La respuesta correcta de la pregunta " + pregunta + " es: " + test[1][j]);
+        encontrada = true;
+    }
+}
+
+if (!encontrada) {
+    System.out.println("Esa pregunta no existe en el test.");
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 //boolean c1 = true;
 //        String nu = "";
