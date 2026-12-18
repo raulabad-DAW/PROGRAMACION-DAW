@@ -69,7 +69,7 @@ quàdruple d'un número (per exemple, 5) cridant a la funció duplicar dues vega
 System.out.print("Dime un número: ");
         double numUsuario = s.nextDouble();
         s.nextLine();
-double per4 = mulDoble(numUsuario*2);
+double per4 = mulDoble(mulDoble(numUsuario));
         System.out.println("Tu número por 4 es: "+per4);
         
         
