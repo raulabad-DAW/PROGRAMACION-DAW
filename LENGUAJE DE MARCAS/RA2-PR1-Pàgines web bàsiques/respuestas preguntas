@@ -16,8 +16,8 @@ La ventaja es que la información que se añade no ocupa espacio hasta que el us
 c) Semàntica de dates: Per què és recomanable fer servir l'etiqueta <time> (amb
 l'atribut datetime) quan escrivim la data d'un esdeveniment o d'un article?
 
-El texto que ve el usuario puede escribirse de muchas formas ("viernes 14", "14/5"), pero el atributo datetime guarda la fecha en un formato estándar que entienden las máquinas, por ejemplo 2027-05-14. 
-Así los buscadores, los navegadores y los asistentes pueden reconocerla como fecha, por ejemplo para añadir el evento a un calendario o ordenar los resultados. También mejora la semántica y el SEO.
+El atributo datetime guarda la fecha en un formato estándar que entienden las máquinas, por ejemplo 2027-05-14. 
+Así los buscadores, los navegadores y los asistentes pueden reconocerla como fecha, por ejemplo para añadir el evento a un calendario o ordenar los resultados.
 
 d) Format científic: Si haguéssim d'escriure la fórmula química de l'aigua (H20) o una
 expressió matemàtica amb potència (m2) en HTML, quines dues etiquetes de text
@@ -31,5 +31,3 @@ la pestanya (per exemple, un PDF)?
 
 El atributo download en la etiqueta <a>:
 <a href="docs/programa.pdf" download>Descargar programa</a>
-
-Con él, el navegador descarga el archivo en lugar de abrirlo en la pestaña.
