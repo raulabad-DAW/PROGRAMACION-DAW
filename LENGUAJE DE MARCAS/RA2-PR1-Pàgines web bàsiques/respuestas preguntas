@@ -1,0 +1,35 @@
+Preguntes:
+a) Semàntica multimèdia: Per a què serveixen les etiquetes <figure> i <figcaption> i
+quina diferència aporten respecte a posar simplement una etiqueta <img> seguida
+d'un <p>?
+
+<figure> agrupa un contenido y <figcaption> es su pie o descripción.
+ Con <img> seguida de un <p>, el navegador solo ve una imagen y un párrafo sueltos. 
+ Con <figure>, la relación queda explícita en el código y los lectores de pantalla y los buscadores saben que ese texto describe esa imagen.
+  
+b) Detalls: Quin avantatge té utilitzar l’etiqueta <details> i <summary> per posar un
+text amb informació extra?
+
+Crean un bloque desplegable nativo. El <summary> es el título que siempre se ve y, al hacer clic, se muestra el resto del contenido.
+La ventaja es que la información que se añade no ocupa espacio hasta que el usuario la pide, así que la página queda mejor. 
+
+c) Semàntica de dates: Per què és recomanable fer servir l'etiqueta <time> (amb
+l'atribut datetime) quan escrivim la data d'un esdeveniment o d'un article?
+
+El texto que ve el usuario puede escribirse de muchas formas ("viernes 14", "14/5"), pero el atributo datetime guarda la fecha en un formato estándar que entienden las máquinas, por ejemplo 2027-05-14. 
+Así los buscadores, los navegadores y los asistentes pueden reconocerla como fecha, por ejemplo para añadir el evento a un calendario o ordenar los resultados. También mejora la semántica y el SEO.
+
+d) Format científic: Si haguéssim d'escriure la fórmula química de l'aigua (H20) o una
+expressió matemàtica amb potència (m2) en HTML, quines dues etiquetes de text
+necessitaríem?
+
+Hacen falta <sub> (subíndice) y <sup> (superíndice)
+
+e) Comportament d'enllaços: Quin atribut hem d'afegir a una etiqueta <a> perquè,
+en clicar-la, el navegador descarregui el fitxer al disc dur en lloc d'intentar obrir-lo a
+la pestanya (per exemple, un PDF)?
+
+El atributo download en la etiqueta <a>:
+<a href="docs/programa.pdf" download>Descargar programa</a>
+
+Con él, el navegador descarga el archivo en lugar de abrirlo en la pestaña.
